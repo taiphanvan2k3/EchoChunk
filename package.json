@@ -43,11 +43,6 @@
     "tailwindcss": "^3.4.19",
     "typescript": "^5"
   },
-  "pnpm": {
-    "overrides": {
-      "jose": "4.15.9"
-    }
-  },
   "overrides": {
     "jose": "4.15.9"
   }

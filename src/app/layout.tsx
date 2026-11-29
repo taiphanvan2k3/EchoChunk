@@ -4,6 +4,7 @@ import "./globals.css";
 import { AuthProvider } from "@/context/AuthContext";
 
 import { Navbar } from "@/components/Navbar";
+import { SiteFooter } from "@/components/SiteFooter";
 import { PracticeModals } from "@/components/PracticeModals";
 import { FirestoreQuotaTracer } from "@/components/dev/FirestoreQuotaTracer";
 import { PullToRefresh } from "@/components/common/PullToRefresh";
@@ -152,6 +153,7 @@ export default async function RootLayout({
                   {children}
                 </PullToRefresh>
               </main>
+              <SiteFooter />
               <PracticeModals />
               <FirestoreQuotaTracer />
             </div>
